@@ -1,0 +1,6 @@
+{
+  "name": "MotoHub AI — by Meesam",
+  "description": "Intelligent Showroom. Smarter Rides. An AI-powered motorcycle showroom, comparison, installment calculator, and booking management web application by Muhammad Meesam Baloch.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
